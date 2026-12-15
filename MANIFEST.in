@@ -1,0 +1,10 @@
+include LICENSE
+include README.md
+include CITATION.cff
+include .zenodo.json
+include CHANGELOG.md
+include PUBLISHING.md
+recursive-include examples *.py
+recursive-include tests *.py
+global-exclude __pycache__
+global-exclude *.py[cod]

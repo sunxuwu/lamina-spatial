@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lamina-spatial"
+version = "0.1.0"
+description = "Knowledge-anchored, deformation-aware, deconfounded integration of serial-section spatial transcriptomics and spatial metabolomics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "The LAMINA authors" }]
+maintainers = [{ name = "The LAMINA authors" }]
+keywords = [
+  "spatial transcriptomics",
+  "spatial metabolomics",
+  "mass spectrometry imaging",
+  "multi-omics integration",
+  "serial sections",
+  "optimal transport",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+h5ad = ["anndata>=0.10", "h5py>=3.8"]
+imzml = ["pyimzML>=1.4"]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/sunxuwu/lamina-spatial"
+Source = "https://github.com/sunxuwu/lamina-spatial"
+Issues = "https://github.com/sunxuwu/lamina-spatial/issues"
+Documentation = "https://github.com/sunxuwu/lamina-spatial#readme"
+"Zenodo archive" = "https://doi.org/10.5281/zenodo.25222606"
+
+[project.scripts]
+lamina = "lamina.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

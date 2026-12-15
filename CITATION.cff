@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use LAMINA in your work, please cite this software release and the accompanying manuscript."
+title: "LAMINA: Layered Annotation-aware Multi-omics iNtegration with Alignment"
+abstract: "Knowledge-anchored, deformation-aware and deconfounded integration of serial-section spatial transcriptomics and spatial metabolomics. LAMINA propagates m/z annotation ambiguity, aligns sections with biochemical-prior-bridged partial optimal transport, removes smooth spatial confounding, and calibrates gene-metabolite coupling against a spatially structured null."
+type: software
+version: 0.1.0
+date-released: "2026-12-15"
+license: MIT
+authors:
+  - name: "The LAMINA authors"
+repository-code: "https://github.com/sunxuwu/lamina-spatial"
+url: "https://github.com/sunxuwu/lamina-spatial"
+doi: "10.5281/zenodo.25222606"
+keywords:
+  - spatial transcriptomics
+  - spatial metabolomics
+  - mass spectrometry imaging
+  - multi-omics integration
+  - optimal transport
+  - spatial permutation test
+references:
+  - type: dataset
+    title: "SpatialMETA paired spatial transcriptomics and metabolomics data"
+    authors:
+      - name: "Tian R"
+        family-names: "Tian"
+        given-names: "R"
+    doi: "10.5281/zenodo.14986870"
+    notes: "Public ST-MSI data used for real-tissue validation in the LAMINA study."

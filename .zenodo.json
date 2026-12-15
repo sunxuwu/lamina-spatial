@@ -1,0 +1,35 @@
+{
+  "title": "LAMINA v0.1.0: Layered Annotation-aware Multi-omics iNtegration with Alignment",
+  "description": "Knowledge-anchored, deformation-aware and deconfounded integration of serial-section spatial transcriptomics (ST) and spatial metabolomics (MSI/SM). LAMINA propagates m/z annotation ambiguity, aligns sections with biochemical-prior-bridged partial optimal transport, removes smooth spatial confounding with a Nystrom RBF basis, and calibrates conditional gene-metabolite coupling against a torus-shift spatial null. The package provides a Python API, a command-line interface, simulated cohorts with ground truth, and algorithmic surrogates of published workflows.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "0.1.0",
+  "creators": [
+    { "name": "Sun, Xuwu" }
+  ],
+  "keywords": [
+    "spatial transcriptomics",
+    "spatial metabolomics",
+    "mass spectrometry imaging",
+    "multi-omics integration",
+    "optimal transport",
+    "spatial permutation test",
+    "bioinformatics software"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14986870",
+      "relation": "references",
+      "resource_type": "dataset",
+      "description": "SpatialMETA paired ST-MSI data used for real-tissue validation"
+    },
+    {
+      "identifier": "10.1038/s41467-025-63915-z",
+      "relation": "references",
+      "resource_type": "publication",
+      "description": "SpatialMETA study that deposited the validation data"
+    }
+  ],
+  "notes": "Source code is MIT licensed. Replace the author placeholder with the final author list before deposit. This file is the Zenodo deposition metadata; upload it together with the sdist/wheel from dist/."
+}
